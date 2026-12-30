@@ -54,7 +54,7 @@ data class JobResult(
 
 object ClipApiClient {
     private val client = OkHttpClient()
-    private const val BASE_URL = "https://your-backend.example.com" // तुमचा backend URL
+    private const val BASE_URL = "https://your-backend.example.com" // backend URL
 
     suspend fun createClipJob(
         videoUrl: String,
